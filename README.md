@@ -122,12 +122,4 @@ Os testes cobrem pseudonimização, regras dos agentes, probabilidades calibrada
 
 Na validação local atual, **15 testes passaram**. Também foram executados testes funcionais com lotes sintéticos para o detector, o orquestrador e o monitoramento. Isso verifica o funcionamento do código, não sua eficácia em dados reais. Não há resultados de produção nem alegações de precisão, recall ou benefício operacional.
 
-## Limitações e riscos
-
-- Os padrões, anomalias e rótulos são artificiais; podem não representar acessos reais ou todos os cenários relevantes.
-- Os limiares, a sensibilidade das tabelas e o mapeamento de risco são demonstrativos e exigem revisão especializada antes de qualquer uso fora deste exercício.
-- Precision, recall, F1 e PR-AUC dependem dos rótulos e da distribuição sintéticos; não garantem desempenho futuro. PSI também depende de janelas, bins e limiares escolhidos.
-- Uma mudança estatística pode ser legítima; alertas e recomendações precisam de contexto e revisão humana.
-- A pseudonimização não elimina todos os riscos de reidentificação. A chave deve ser protegida e rotacionada conforme uma política definida.
-- A integração opcional com Claude foi adiada. O modo atual funciona offline e não envia dados a um LLM.
-- O projeto não oferece garantia de conformidade legal, segurança operacional ou disponibilidade.
+.
